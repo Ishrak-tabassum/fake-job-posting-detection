@@ -28,6 +28,8 @@ jobs:
 
       - name: Run tests
         working-directory: Project3_Fake_Job_Posting
+        env:
+          PYTHONPATH: ${{ github.workspace }}/Project3_Fake_Job_Posting
         run: pytest -q tests/
 
       - name: Build release package
