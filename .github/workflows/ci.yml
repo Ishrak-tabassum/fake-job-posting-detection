@@ -30,7 +30,15 @@ jobs:
 
       - name: Run unit tests
         working-directory: Project3_Fake_Job_Posting
-        run: pytest -q tests/
+        env:
+          PYTHONPATH: ${{ github.workspace }}/Project3_Fake_Job_Posting
+        run: |
+          echo "Checking project structure..."
+          pwd
+          ls -la
+          ls -la src
+          python -c "from src.monitoring import calculate_psi; print('Import successful')"
+          pytest -q tests/
 
       - name: Validate notebook
         working-directory: Project3_Fake_Job_Posting
