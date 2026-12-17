@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+sentence-transformers
+transformers
+torch
+flaml[automl]
+mlflow
+joblib
+scipy
+matplotlib
+seaborn
+pytest
+nbformat
+fastapi
+uvicorn
